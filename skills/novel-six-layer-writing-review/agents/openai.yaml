@@ -1,0 +1,7 @@
+interface:
+  display_name: "小说六层审校器"
+  short_description: "按六层检查设定、人物、剧情、追读动力与文风"
+  default_prompt: "请用 $novel-six-layer-writing-review 审校选定片段，标明推断及证据位置。只要求反馈时保留原文。"
+
+policy:
+  allow_implicit_invocation: false

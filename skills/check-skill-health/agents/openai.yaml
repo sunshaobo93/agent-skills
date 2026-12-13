@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skill 静态检查"
+  short_description: "检查指定本地目录的入口、引用与展示配置，不执行目标命令"
+  default_prompt: "Use $check-skill-health for a static review of the local directory I specify. Report limits and do not run target commands."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Logic Detection"
+  short_description: "Find contradictions, reasoning gaps, and self-consistency issues."
+  default_prompt: "Use $logic-detection to inspect this text or plan for contradictions, causal gaps, and self-consistency problems."
+
+policy:
+  allow_implicit_invocation: true

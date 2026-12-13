@@ -1,0 +1,7 @@
+interface:
+  display_name: "阅读背景助手"
+  short_description: "区分原文、事实与推断，补充理解所需的背景"
+  default_prompt: "请用 $reading-context 解释这段文字所需的背景和前因后果，仅使用公开检索词，标明未核实的内容。"
+
+policy:
+  allow_implicit_invocation: false

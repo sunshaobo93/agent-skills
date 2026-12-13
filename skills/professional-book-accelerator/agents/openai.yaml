@@ -1,0 +1,7 @@
+interface:
+  display_name: "Book Mastery"
+  short_description: "Turn a book or chapter into a study plan, drills, and review loops"
+  default_prompt: "Use $professional-book-accelerator with my book, chapter, notes, or PDF plus my mastery target and deadline. Build the smallest study pack that gets me to usable mastery: priorities, concept dependencies, confusion traps, drills, and next review steps."
+
+policy:
+  allow_implicit_invocation: true
